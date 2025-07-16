@@ -344,5 +344,3 @@ let output = (function (x) {
 console.log(output); //3
 // IIFE - Immediately Invoked Function Expression which will execute with the value of x as 3. Now the delete operator only works with objects and is
 // used to delete keys from a object. Therefore the function will return 3 and the value 3 will be assinged to output variable.
-
-
